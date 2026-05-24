@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hisuperdev — independent iOS developer</title>
+<meta name="description" content="Independent iOS developer. Building HiRemote — a free iPhone, iPad, and Apple Watch remote for every Hisense smart TV.">
+
+<style>
+  :root {
+    --bg: #fafafa; --fg: #1c1313; --muted: #5a6379;
+    --accent: #0abdbd; --accent-dark: #067878;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter,
+          system-ui, sans-serif;
+    padding: 4rem 1.5rem; max-width: 660px; margin-inline: auto;
+  }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 .5rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.5rem; margin-bottom: .75rem; color: var(--fg); }
+  p { margin: 0 0 1rem; color: var(--fg); }
+  p.muted { color: var(--muted); }
+  a { color: var(--accent-dark); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1.5px; }
+  a:hover { color: #045555; }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  li { margin-bottom: .35rem; }
+  .lead { font-size: 1.15rem; line-height: 1.5; color: var(--muted); margin-bottom: 2rem; }
+  .card { background: white; border: 1px solid #e5e8f0; border-radius: 14px; padding: 1.5rem; margin: 1.5rem 0; }
+  .card h3 { margin: 0 0 .5rem; font-size: 1.05rem; color: var(--fg); }
+  .card p { font-size: .95rem; margin-bottom: 0; }
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid #e5e8f0; font-size: .85rem; color: var(--muted); }
+  .pill { display: inline-block; padding: 2px 9px; border-radius: 999px; background: rgba(10,189,189,0.12); color: var(--accent-dark); font-size: 12px; font-weight: 600; margin-right: 6px; }
+</style>
+</head>
+<body>
+
+<h1>hisuperdev</h1>
+<p class="muted">independent iOS developer</p>
+
+<p class="lead">
+I build small, focused iOS utilities for things the official apps get wrong. Privacy-first, no accounts, no analytics — what the user expects a free utility to be.
+</p>
+
+<h2>Currently shipping</h2>
+
+<div class="card">
+  <h3>
+    <a href="https://hiremote.app">HiRemote</a> — a Hisense TV remote for iPhone, iPad &amp; Apple Watch
+  </h3>
+  <p>
+    <span class="pill">iOS</span>
+    <span class="pill">Apple Watch</span>
+    <span class="pill">SwiftUI</span>
+  </p>
+  <p style="margin-top:.5rem">
+    Free. No account. Works with every Hisense smart-TV platform — VIDAA, Roku TV, Google TV, Fire TV. Built because the official <em>RemoteNOW</em> app sits at a 1.9-star App Store rating and requires a Hisense Connect login for basic volume control. See <a href="https://hiremote.app/which-hisense-tv">the 30-second quiz</a> to find which Hisense platform a TV runs on, or <a href="https://hiremote.app/blog">read the setup guides</a>.
+  </p>
+  <p style="margin-top:.75rem">
+    <a href="https://apps.apple.com/us/app/remote-for-hisense-tv/id6740401390">Download on the App Store →</a>
+  </p>
+</div>
+
+<h2>Also worth reading</h2>
+<ul>
+  <li><a href="https://hiremote.app/hisense-roku-tv-remote">Free online Roku TV remote</a> — works in any browser, no install, supports Hisense / TCL / Insignia / Onn / Element / Sharp / Philips Roku TVs</li>
+  <li><a href="https://hiremote.app/blog/hisense-tv-remote-not-working">Hisense TV remote not working — 7 fixes</a></li>
+  <li><a href="https://hiremote.app/blog/lost-hisense-tv-remote">Hisense TV remote replacement — 4 options ranked</a></li>
+</ul>
+
+<h2>What I care about as a developer</h2>
+<ul>
+  <li><strong>Privacy by default.</strong> No third-party SDKs, no analytics, no remote logging in <a href="https://hiremote.app/privacy">HiRemote</a>. Commands stay on the local Wi-Fi between the iPhone and the TV.</li>
+  <li><strong>Apple Watch as a first-class surface.</strong> A wrist remote should feel like the OS, not like a phone-shrunk webpage.</li>
+  <li><strong>Reverse-engineering smart-TV protocols.</strong> Roku ECP, Hisense VIDAA, Google TV ADB-over-WiFi, Fire TV ADB — each has quirks worth writing about. <a href="https://dev.to/hisuperdev">I write about them on dev.to</a>.</li>
+</ul>
+
+<h2>Writing</h2>
+<p class="muted" style="font-size:.95rem;">
+  Long-form notes live on <a href="https://hiremote.app/blog">the HiRemote blog</a> — setup guides, troubleshooting walkthroughs, honest reviews of competing apps in the niche.
+</p>
+
+<h2>Contact</h2>
+<p style="font-size:.95rem;">
+  Build feedback or partnership inquiries: <a href="mailto:support@hiremote.app">support@hiremote.app</a>.
+</p>
+
+<footer>
+  <p>
+    Source for this page lives at <a href="https://github.com/hisuperdev/hisuperdev.github.io">github.com/hisuperdev/hisuperdev.github.io</a>. No tracking, no cookies, no JavaScript loaded.
+  </p>
+</footer>
+
+</body>
+</html>
